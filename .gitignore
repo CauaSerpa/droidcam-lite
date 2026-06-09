@@ -1,0 +1,18 @@
+# Android
+*.iml
+.gradle/
+.local.properties
+.idea/
+build/
+captures/
+.externalNativeBuild/
+
+# Kotlin
+*.kotlin_metadata
+
+# Logs
+*.log
+
+# Mac/Windows
+.DS_Store
+Thumbs.db
